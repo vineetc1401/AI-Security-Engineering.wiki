@@ -1,7 +1,7 @@
 Evolution of Cybersecurity 
 1. AI is adding a completely new layer to cybersecurity
-    1.1 New Tech Stack : Models, RAG, MCP, Agentic Workflows
-    1.2 New Risks: Prompt injections, RAG Poisoning, MCP Risks, Agent Hijacking and many more...
+    1. New Tech Stack : Models, RAG, MCP, Agentic Workflows
+    2. New Risks: Prompt injections, RAG Poisoning, MCP Risks, Agent Hijacking and many more...
 2. Increasing risk to cyberattack now with the advent of AI and need to be addressed and worked upon....
 3. If we look into the trend in the past years, we have following cyber risks that has been increased over the past year
      1. AI vulnerabilities => 87% 
